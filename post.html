@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- basic -->
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <!-- mobile metas -->
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="viewport" content="initial-scale=1, maximum-scale=1">
+      <!-- site metas -->
+      <title>Pork</title>
+      <meta name="keywords" content="">
+      <meta name="description" content="">
+      <meta name="author" content="">
+      <!-- bootstrap css -->
+      <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+      <!-- style css -->
+      <link rel="stylesheet" type="text/css" href="css/style.css">
+      <!-- Responsive-->
+      <link rel="stylesheet" href="css/responsive.css">
+      <!-- fevicon -->
+      <link rel="icon" href="images/fevicon.png" type="image/gif" />
+      <!-- font css -->
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+      <!-- Scrollbar Custom CSS -->
+      <link rel="stylesheet" href="css/jquery.mCustomScrollbar.min.css">
+      <!-- Tweaks for older IEs-->
+      <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+</head>
+<body>
+    <div class="header_section header_bg">
+         <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+               <a class="navbar-brand" href="index.html"><img src="images/Tester.png" ></a>
+               <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+               <span class="navbar-toggler-icon"></span>
+               </button>
+               <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                  <ul class="navbar-nav ml-auto"> 
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                     </li>
+                     <li class="navbar-nav ml-auto">
+                        <a class="nav-link" href="blog.php">Blog</a>
+                     </li>
+                      <li class="navbar-nav ml-auto">
+                        <a class="nav-link" href="post.html">Post</a>
+                     </li>
+                    <li class="nav-item">
+                         <a class="nav-link" href="#"><i class="fa fa-search" aria-hidden="true"></i></a>
+                    </li>
+                   </ul>
+               </div>
+            </nav>
+         </div>
+      </div>
+      <!-- header section end -->
+      <!-- submision form start -->
+      <div class="about_section layout_padding">
+         <div class="container">
+            <div class="row justify-content-center">
+               <div class="col-md-8">
+                  <div class="recipe-card">
+                     <h2 class="recipe-title text-center">Share Your Recipe</h2>
+                     <form action="submit.php" method="post" enctype="multipart/form-data" class="mt-3">
+                        <div class="form-group">
+                           <label for="category" >Category</label>
+                           <select name="category" id="category" class="form-control" required>
+                              <option value="" disabled selected>Select Category</option>
+                              <option value="Pork">Pork</option>
+                              <option value="Chicken">Chicken</option>
+                              <option value="Beef">Beef</option>
+                              <option value="Fish">Fish</option>
+                              <option value="Vegetable">Vegetable</option>
+                              <option value="Seafood">Seafood</option>
+                           </select>
+                        </div><br>
+                        <div class="form-group">
+                           <label for="user_name">Your Name</label>
+                           <input type="text" id="user_name" name="user_name" class="form-control" placeholder="Your Name" required>
+                        </div><br>
+                        <div class="form-group">
+                           <label for="dish_name">Dish Name</label>
+                           <input type="text" id="dish_name" name="dish_name" class="form-control" placeholder="Dish Name" required>
+                        </div><br>
+                        <div class="form-group">
+                           <label for="content">Recipe</label>
+                           <textarea id="content" name="content" class="form-control" placeholder="Your recipe here..." rows="6" required></textarea>
+                        </div><br>
+                        <div class="form-group">
+                           <label for="image">Image (optional)</label>
+                           <input type="file" id="image" name="image" class="form-control-file">
+                        </div>
+                        <div class="text-center">
+                           <button type="submit" class="btn btn-custom">Post Recipe</button>
+                        </div>
+                     </form>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+        <!-- submision form end -->
+</body>
+</html>
